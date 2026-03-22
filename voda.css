@@ -1,0 +1,142 @@
+body{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.hero-header-slide{
+    background-image: url("mes images/roamingfestiveseason2024 (1).png");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    height: 400px;
+    padding-top: 0;
+}
+nav {
+    background-color: #505049;
+    height: 60px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.nav-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    height: 100%;
+}
+
+.logo-header img {
+    width: 80px;
+    height: auto;
+}
+
+.logo-header img{
+    padding-bottom: 1em;
+    width: 100px;
+    height: 100px;
+}
+.nav-main ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 1rem;
+}
+
+.nav-main ul li a {
+    color: #FFFFFF;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.nav-main ul li a:hover {
+    color: #ed1c24;
+}
+.list-items li , a{
+    padding-top: 10px;
+    list-style: none;
+    text-decoration: none;
+}
+
+.white-container {
+    background: linear-gradient(to right, #f8f8f8 0%, #ffffff 50%, #f0f0f0 100%); /* subtle gray-white band */
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+    box-shadow: 0 -1px 2px rgba(0,0,0,0.05);
+}
+
+.list-white-contenaire-1 ul li a{
+     gap: 3rem;
+}
+
+.list-white-contenaire-2 ul li a{
+
+     gap: 3rem;
+}
+
+
+.white-container ul , li {
+    padding-bottom: 10px;
+    display: flex;
+    color: #000000;
+    
+}
+
+.list-white-contenaire-1  ul li a{
+    color: #000000;
+    display: flex;
+}
+
+.list-white-contenaire-2  ul li a{
+    color: #000000;
+    display: flex;
+}
+
+.sub-nav-left ul,
+.list-white-contenaire-2 ul {
+    display: flex;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 1.5rem;
+}
+
+.sub-nav-left ul li a,
+.list-white-contenaire-2 ul li a {
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.sub-nav-left ul li a:hover,
+.list-white-contenaire-2 ul li a:hover {
+    color: #ed1c24;
+}
+
+.list-white-contenaire-2 {
+    display: flex;
+}
+
+.logo-header img{
+    width: 40px;
+    height: 40px;
+    padding-top: 20px;
+}
+
+/* -------SLide---images----vodacom----- */
+@keyframes{
+
+
+
+}
